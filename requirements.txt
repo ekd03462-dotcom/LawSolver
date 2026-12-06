@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+pymupdf
+pytesseract
+pillow
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
